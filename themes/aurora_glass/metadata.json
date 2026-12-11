@@ -1,0 +1,12 @@
+{
+  "format_version": 3,
+  "id": "pixelboard_aurora_glass_v2",
+  "name": "Aurora Glass",
+  "prefer_key_border": true,
+  "lock_key_border": false,
+  "is_light_theme": false,
+  "style_sheets": ["variables.css", "style_sheet_md2.css", "glass.css"],
+  "flavors": [
+    { "type": "BORDER", "style_sheets": ["style_sheet_md2_border.css", "glass.css"] }
+  ]
+}

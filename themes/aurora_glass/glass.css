@@ -1,0 +1,27 @@
+/* Aurora Glass: soft glow image behind transparent keyboard areas */
+.keyboard-background {
+    background_color: #3a3b45;
+    background_image_ref: "background.png";
+    background_image_gravity: bottom;
+    background_image_scale_mode: fill_horizontal|fill_vertical;
+}
+.keyboard-body-area,
+.keyboard-base-area,
+.keyboard-header-area,
+.candidates-area {
+    background_color: #00000000;
+}
+/* the image stops above the system nav bar; match its bottom edge */
+.navbar,
+.navbar.for-one-handed,
+.navbar-overlay {
+    background_color: #33343d;
+}
+
+/* All keys share one colour, so the action (enter/search) icon needs a light colour */
+.icon.for-action-key,
+.icon.for-action-key:pressed,
+.icon.for-action-key.for-action-default-key,
+.icon.for-action-key.for-action-default-key:pressed {
+    color: #ececf0;
+}

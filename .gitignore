@@ -1,0 +1,11 @@
+build/
+apk/
+decoded/
+decoded-src/
+importer/classes/
+importer/dex/
+themes/styles/
+themes/lookalikes/
+*.keystore
+*.jks
+.DS_Store
